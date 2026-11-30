@@ -7,6 +7,8 @@ title: Principles of Game Audio and Sound Design
 
 A practical guide to game sound design and audio implementation, taught through examples built in Unity.
 
+![Cover of Principles of Game Audio and Sound Design, 2nd Edition](./assets/images/PGASD_2ed_BookCover.jpg){: width="320" }
+
 Here, you'll find links, errata, and additional documentation.
 
 **How to cite:** Sinclair, J.-L., & Cardona, D. (2026). *Principles of game audio and sound design: Sound design and audio implementation for interactive and immersive media* (2nd ed.). Routledge. [https://doi.org/10.4324/9781003639503](https://doi.org/10.4324/9781003639503)
